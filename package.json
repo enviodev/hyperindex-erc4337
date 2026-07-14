@@ -7,7 +7,7 @@
     "watch": "tsc --watch",
     "codegen": "envio codegen",
     "dev": "envio dev",
-    "start": "ts-node generated/src/Index.bs.js"
+    "start": "envio start"
   },
   "devDependencies": {
     "@types/node": "^22.10.1",
@@ -15,6 +15,10 @@
     "typescript": "^5.7.2"
   },
   "dependencies": {
-    "envio": "^2.21.5"
+    "envio": "3.2.1"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
   }
 }

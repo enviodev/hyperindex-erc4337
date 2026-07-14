@@ -1,15 +1,11 @@
-import {
-  EntryPointV0_7_0_UserOperationEvent_eventArgs,
-  EntryPointV0_7_0,
-  EntryPointV0_8_0_UserOperationEvent_eventArgs,
-  EntryPointV0_8_0,
-  eventLog,
-  handlerContext,
-} from "generated";
+import { indexer, EntryPointV0_7_0_UserOperationEvent_eventArgs, EntryPointV0_7_0, EntryPointV0_8_0_UserOperationEvent_eventArgs, EntryPointV0_8_0, eventLog, handlerContext } from "envio";
 
-EntryPointV0_7_0.UserOperationEvent.handler(async ({ event, context }) => {
+indexer.onEvent(
+  { contract: "EntryPointV0_7_0", event: "UserOperationEvent" },
+  async ({ event, context }) => {
   handleUserOperationEvent_0_7(event, context);
-});
+}
+);
 
 async function handleUserOperationEvent_0_7(
   event: eventLog<EntryPointV0_7_0_UserOperationEvent_eventArgs>,
@@ -39,9 +35,12 @@ async function handleUserOperationEvent_0_7(
   });
 }
 
-EntryPointV0_8_0.UserOperationEvent.handler(async ({ event, context }) => {
+indexer.onEvent(
+  { contract: "EntryPointV0_8_0", event: "UserOperationEvent" },
+  async ({ event, context }) => {
   handleUserOperationEvent_08(event, context);
-});
+}
+);
 
 async function handleUserOperationEvent_08(
   event: eventLog<EntryPointV0_8_0_UserOperationEvent_eventArgs>,

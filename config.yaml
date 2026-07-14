@@ -18,9 +18,8 @@ field_selection:
     - transactionIndex
     - hash
     - from
-unordered_multichain_mode: true
 rollback_on_reorg: false
-networks:
+chains:
   - id: 1
     start_block: 0
     contracts:
