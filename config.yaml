@@ -1,4 +1,5 @@
 name: ERC4337 Indexer
+disable_default_cross_chain: true # recommended; default in HyperIndex v4
 description: ERC4337 Account and Module Indexer
 contracts:
   - name: EntryPointV0_7_0
