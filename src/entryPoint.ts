@@ -18,7 +18,6 @@ async function handleUserOperationEvent_0_7(
 
   context.UserOp.set({
     id: `${event.chainId}-${hash}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: event.block.timestamp,
     transactionIndex: event.transaction.transactionIndex,
@@ -53,7 +52,6 @@ async function handleUserOperationEvent_08(
 
   context.UserOp.set({
     id: `${event.chainId}-${hash}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: event.block.timestamp,
     transactionIndex: event.transaction.transactionIndex,

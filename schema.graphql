@@ -1,6 +1,5 @@
 type UserOp {
   id: ID!
-  chainId: Int!
   blockNumber: Int!
   blockTimestamp: Int! @index
   transactionIndex: Int!
